@@ -1,0 +1,62 @@
+.card {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #d7deea;
+  border-radius: 12px;
+  background: #ffffff;
+  width: 300px;
+  height: 200px;
+}
+
+.cardTop,
+.cardBottom,
+.itemRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.guestName,
+.orderId {
+  margin: 0;
+}
+
+.guestName {
+  font-size: 18px;
+}
+
+.orderId {
+  color: #5f6b7a;
+  font-size: 13px;
+}
+
+.status {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3346a3;
+  text-transform: capitalize;
+  font-size: 13px;
+}
+
+.items {
+  display: grid;
+  gap: 8px;
+}
+
+.action {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #3346a3;
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.action:disabled {
+  cursor: default;
+  opacity: 0.6;
+}

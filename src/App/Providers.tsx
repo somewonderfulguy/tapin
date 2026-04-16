@@ -1,4 +1,5 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { NuqsAdapter } from 'nuqs/adapters/react';
 import type { ReactNode } from 'react';
 
 const queryClient = new QueryClient({
@@ -11,5 +12,7 @@ const queryClient = new QueryClient({
 });
 
 export const Providers = ({ children }: { children: ReactNode }) => (
-  <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
+  <NuqsAdapter>
+    <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
+  </NuqsAdapter>
 );

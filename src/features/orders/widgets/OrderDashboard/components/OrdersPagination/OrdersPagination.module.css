@@ -1,0 +1,32 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pageButton,
+.pageButtonActive {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #d7deea;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.pageButtonActive {
+  border-color: #3346a3;
+  background: #3346a3;
+  color: #ffffff;
+}
+
+.meta {
+  color: #5f6b7a;
+  font-size: 14px;
+  text-align: center;
+  display: block;
+  width: 100%;
+}

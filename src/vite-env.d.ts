@@ -3,6 +3,7 @@
 
 interface ImportMetaEnv {
   readonly VITE_MSW_ENABLED: string;
+  readonly VITE_MSW_REQUEST_DELAY_MS: string;
 }
 
 interface ImportMeta {
