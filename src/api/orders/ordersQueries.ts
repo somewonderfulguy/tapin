@@ -92,21 +92,3 @@ export const useUpdateOrderStatus = () => {
     },
   });
 };
-
-// example from other project
-// export const useMutatePlayQueue = (
-//   options?: UseMutationOptions<unknown, Error, string[]>,
-// ) => {
-//   const queryClient = useQueryClient();
-//   const { musicService } = useServices();
-//   return useMutation({
-//     mutationFn: async (songIds: string[]) => {
-//       const response = await musicService.addSongsToPlayQueue(songIds);
-//       void queryClient.invalidateQueries({
-//         queryKey: musicKeys.playQueueSongs(),
-//       });
-//       return response;
-//     },
-//     ...options,
-//   });
-// };
